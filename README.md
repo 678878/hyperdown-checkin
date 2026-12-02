@@ -5,7 +5,7 @@
 [![License: Personal Use](https://img.shields.io/badge/license-personal%20use-lightgrey.svg)](#许可与免责)
 
 用 **Python 3** 自动完成 [Hyperdown](https://hyperdown.net) 每日签到，领取免费高速流量。  
-协议对齐官方桌面客户端（**v1.1.4**）的登录 / 查询 / 安全签到接口，**不依赖** Windows 客户端常驻运行。
+协议对齐官方桌面客户端（**v1.1.4**）的登录 / 查询 / 安全签到接口，**不依赖** Windows 客户端常驻运行。 
 
 > **GitHub Pages 不能跑签到。** 定时执行请用 **GitHub Actions**（本仓库已内置 workflow），或自有 VPS 上的 systemd timer。
 
